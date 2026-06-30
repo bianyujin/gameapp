@@ -13407,7 +13407,11 @@
       "更新日志": "完结\nBuild.11070721\n1.0.1\nPatch__0423\n修正了在关卡完成后按ESC会导致游戏冻结或崩溃的问题。\n修正了为某些CG场景选择“跳过”会导致CG图像不会消失并导致游戏冻结的问题。\n修正了CG屏幕在播放结束后无法正常关闭的问题。\n修正了宝箱怪物的CG图像无法正确加载的问题。\n修正了某些地图的视野限制在离开地图后无法正确移除的问题。\n修正了使用某些技能后菜单会出现故障的问题。\n修正了游戏在某些过场中偶尔会卡在白屏幕上的问题。\n修复了某些过场中出现错误文本的问题。\n修正了游戏卡在地图某些区域的问题。\n修正了使用温泉无法消除“Chitai”状态影响的问题。\n修复了库中某些CG图像只显示文本而不显示实际图像的问题。\n修复了“腐败光环”效果无法正确显示和重复发送消息的问题。\n修复了语言开关未完全实现的问题。\n修正了紫色水晶的触发顺序不正确导致游戏冻结的问题。\n删除了石像CG图像的马赛克效果。\n删除了导致大量错误的快速保存/加载功能（F5/F9）。\n关于这款游戏\nThe Agnietta ~治癒使与受诅咒的地城~\n[故事背景]\n游戏内容描述身为神圣治癒使的女主角接受任务去淨化受诅咒的地城。途中可能会碰到各种魔物、陷阱、友善或是不怀好意的NPC等待女主上门。\n[游戏玩法]\n以俯瞰视角进行的动作RPG。游戏过程中女主可能会因各种际遇学习到新的技能，\n有的技能可能是纯粹正向的攻击技能，有的则可能对身体产生副作用。\n所有战斗内容与过程都即时演算于游戏画面上，\n也没有任何暗雷的设计，因此玩家可根据女主的状态决定战斗或躲避难缠的怪物。\n[丰富的立绘]\n各场景有独特的怪物会对女主展开攻击。\n多数的怪物可能会「附身」、「缠上」、「寄生」在女主的身上，并即时对女主产生负面影响。\n有些谜题或是敌人甚至需要反过来利用怪物缠上身体后来解决。\n且立绘也会针对女主的现况即时做出改变，会有甚麽样的组合还请多尝试囉！\n[丰富高品质的CG 战败继续游玩]\n游戏内有高品质且丰富差分的CG。绝大部分战败所进入的CG场景并不会导致游戏结束，\n而是会让女主带着某些负面状态起身并继续游戏。\n但是女主身体的一切状况都会被如实的「纪录」下来，并且可能影响某些战斗或剧情的触发。",
       "视频": "未开始"
     },
-    "title": "治愈使与受诅咒的地下城 治愈使與受詛咒的地城 治癒使と呪われたダンジョン Ver1.05 The Agnietta v1.05 官中步兵版+DLC [2.3G]"
+    "title": "治愈使与受诅咒的地下城 治愈使與受詛咒的地城 治癒使と呪われたダンジョン Ver1.05 The Agnietta v1.05 官中步兵版+DLC [2.3G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/30/-2026-06-30-165623.png",
+      "https://image.acg.lol/file/2026/06/30/image.md.png"
+    ]
   },
   {
     "id": 1782854483262.5413,
@@ -24035,7 +24039,11 @@
       "更新日志": "游戏概述：\n重要的恋人……最近样子有点不对劲……\n「怎么了，拉娜欧？身体不舒服吗？」\n「嗯……有、有点……哈啊哈啊……可能是……有点累了……」\n以男性视角描绘的NTR题材RPG。\n重逢的魔法师拉娜欧与强化魔法师罗宾。两人在命运的引导下成为恋人……\n然而，第三者的魔爪正悄然逼近……\n不知不觉中，重要的恋人却……\n剧情梗概\n身为强化魔法师的罗宾，在所属的「豪杰之金狼」小队中一直遭受冷遇。\n某天，他鼓起勇气离开小队，重获自由后，为实现多年梦想，动身前往迷宫都市挑战非定型不完全迷宫「拉比林斯」。\n罗宾为组建新队伍来到公会，但因强化魔法师职业冷门而无人组队。此时，他在公会门口救下一位陷入麻烦的少女。\n被救的少女竟是罗宾当年任教实习的魔法学校学生——拉娜欧。\n欣喜重逢的罗宾与拉娜欧组队，共同挑战「拉比林斯」。\n从纯爱走向NTR\n细致刻画压倒性的无力感与焦躁感\n（前期纯爱剧情可跳过）\n基础CG82张（含H场景64张）\nH事件场景75个\n文本量约40万字（相当于4本文库本）\n含纯爱路线/NTR路线/堕落路线\n三种不同结局\n系统\n指令式RPG\n战斗跳过功能\n情色BGV支持\n消息跳过功能\n自动播放消息\n窗口隐藏功能\n回忆房间\n全事件解锁\n情色状态系统",
       "视频": "未开始"
     },
-    "title": "隶属与解放的迷宫（隷属と解放のラビリンス）V1.4 AI汉化+全CG【5.30G】"
+    "title": "隶属与解放的迷宫（隷属と解放のラビリンス）V1.4 AI汉化+全CG【5.30G】",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/image70cfb065f281818f.png",
+      "https://image.acg.lol/file/2026/06/23/20.md.png"
+    ]
   },
   {
     "id": 1782854483263.0444,
@@ -80002,7 +80010,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1m5K-vYuKSNU64FFcPidS_w 提取码: eddr",
       "视频": "未开始"
     },
-    "title": "极道无赖EX:女警鮎川光--  極道無頼EX:女警鮎川光 v1.121 正式版+存档[2.3G/1.3G]"
+    "title": "极道无赖EX:女警鮎川光--  極道無頼EX:女警鮎川光 v1.121 正式版+存档[2.3G/1.3G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/05/image.md.png",
+      "https://image.acg.lol/file/2026/06/05/1-5.md.jpg",
+      "https://image.acg.lol/file/2026/06/05/1-3.md.jpg"
+    ]
   },
   {
     "id": 1782854483267.8738,
@@ -80080,7 +80093,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1nckdwRau52RfnJseDfCusg 提取码:g72n",
       "视频": "未开始"
     },
-    "title": "NTR偶像: 似曾相识 NTR Idol: Déjà Vu NTRアイドル: デジャヴ v1.07官中步兵 +存档[2.4G]"
+    "title": "NTR偶像: 似曾相识 NTR Idol: Déjà Vu NTRアイドル: デジャヴ v1.07官中步兵 +存档[2.4G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/21/QQ20260620140140.md.jpg",
+      "https://image.acg.lol/file/2026/06/21/QQ20260620140201.md.jpg"
+    ]
   },
   {
     "id": 1782854483267.4673,
@@ -80158,7 +80175,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1_G-W34rzksQFJ6QPNstT9A 提取码:314o",
       "视频": "未开始"
     },
-    "title": "星之牧歌 星飼いの詩 Poem of the Starherd 官中步兵+存档[1G]"
+    "title": "星之牧歌 星飼いの詩 Poem of the Starherd 官中步兵+存档[1G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/21/download7187e39f3c1ef91c.png",
+      "https://image.acg.lol/file/2026/06/21/imagedb7fbd2fb6c60890.png",
+      "https://image.acg.lol/file/2026/06/21/R-4.md.png"
+    ]
   },
   {
     "id": 1782854483267.7622,
@@ -80236,7 +80258,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1RqMpogU4viiVKgM8_Kguyg 提取码: enuk",
       "视频": "未开始"
     },
-    "title": "『异世界NTR旅馆 ～恋人和妹妹在不知不觉间被夺走～ 【异世宿】』『異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ 【イセヤド】』v1.35+存档[3.7G]"
+    "title": "『异世界NTR旅馆 ～恋人和妹妹在不知不觉间被夺走～ 【异世宿】』『異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ 【イセヤド】』v1.35+存档[3.7G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/03/image08ea788c4ba4b7e0.png",
+      "https://image.acg.lol/file/2026/06/03/433-10.md.jpg"
+    ]
   },
   {
     "id": 1782854483267.9138,
@@ -80396,7 +80422,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1tU88dkrlmUBwbGLNoC89nA 提取码:91zr",
       "视频": "未开始"
     },
-    "title": "发Q的小母猫 ～抑郁女仆的无力服侍 给她闻木天蓼强○发Q～サカって！メス猫ちゃん ～ダウナーメイドの無気力ご奉仕、またたび嗅がせて強○発情！～v1.1官中【2.8G】"
+    "title": "发Q的小母猫 ～抑郁女仆的无力服侍 给她闻木天蓼强○发Q～サカって！メス猫ちゃん ～ダウナーメイドの無気力ご奉仕、またたび嗅がせて強○発情！～v1.1官中【2.8G】",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/22/1-3.md.jpg",
+      "https://image.acg.lol/file/2026/06/22/image83f4fbd38b9f137c.png",
+      "https://image.acg.lol/file/2026/06/22/1-1.md.jpg"
+    ]
   },
   {
     "id": 1782854483267.3474,
@@ -80474,7 +80505,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1F5mrfI47TGRP7YVPOKCJag 提取码:ar2o",
       "视频": "未开始"
     },
-    "title": "妈妈为何这样 He Maid Her Fall v0.9.0官中步兵带全CG[8/7.45G]"
+    "title": "妈妈为何这样 He Maid Her Fall v0.9.0官中步兵带全CG[8/7.45G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/22/R-1.md.jpg",
+      "https://image.acg.lol/file/2026/06/22/R-2.md.png"
+    ]
   },
   {
     "id": 1782854483267.1292,
@@ -80552,7 +80587,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1_YCeFqkJLxv66MqLjZcjVA 提取码:e59e",
       "视频": "未开始"
     },
-    "title": "鲁蛇穿越异世界 -ZA、打工、万事屋  Loser Got Isekai'd – Sex, Side Jobs, and Odd Tasks  v1.0.0.11 官中步兵+存档[1G]"
+    "title": "鲁蛇穿越异世界 -ZA、打工、万事屋  Loser Got Isekai'd – Sex, Side Jobs, and Odd Tasks  v1.0.0.11 官中步兵+存档[1G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/23/1-7.md.jpg",
+      "https://image.acg.lol/file/2026/06/23/1-8.md.jpg"
+    ]
   },
   {
     "id": 1782854483267.9468,
@@ -80630,7 +80669,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1A9cdlRtie6IIAiuHBsMcdQ 提取码:c8m0",
       "视频": "未开始"
     },
-    "title": "女同格斗 女同性恋大战！レズバト! Lesbian Battle! va0.5b [5G]"
+    "title": "女同格斗 女同性恋大战！レズバト! Lesbian Battle! va0.5b [5G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/22/image7fd17e78cea1319d.png",
+      "https://image.acg.lol/file/2026/06/22/image1c606d8a068de9fe.png",
+      "https://image.acg.lol/file/2026/06/22/imagee5e3f25522ed235d.png"
+    ]
   },
   {
     "id": 1782854483268.9866,
@@ -80708,7 +80752,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1B8d7fmRT7WWb3rrJF2YUrg?pwd=rap2",
       "视频": "未开始"
     },
-    "title": "末日世界Apocalyptic World v0.82a 赞助版 浏览器翻译 [3.7G]"
+    "title": "末日世界Apocalyptic World v0.82a 赞助版 浏览器翻译 [3.7G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/01/25/-2026-01-24-023209.md.png",
+      "https://image.acg.lol/file/2026/06/24/image9d06594075e6cb5f.png",
+      "https://image.acg.lol/file/2026/05/22/image40b3d328aba3f8f8.md.png"
+    ]
   },
   {
     "id": 1782854483268.1907,
@@ -80786,7 +80835,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/15F83oue-ENyCKD56rPc1Sg?pwd=2ui4",
       "视频": "未开始"
     },
-    "title": "疯狂岛 生存游戏 Mad Island V26.06.23官中步兵+DLC+控制台代码 [1.4G]"
+    "title": "疯狂岛 生存游戏 Mad Island V26.06.23官中步兵+DLC+控制台代码 [1.4G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/05/23/image.md.png",
+      "https://image.acg.lol/file/2026/06/30/1-28e3b83ddc5e16d63.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.9385,
@@ -80864,7 +80917,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1k9looK5AeC7VOoNxXUyj6w 提取码:x22c",
       "视频": "未开始"
     },
-    "title": "幻想C馆 -天狗之廓-幻想C館 -天狗の廓GensouBrothel官中+全回想存档 [1.4G/657M]"
+    "title": "幻想C馆 -天狗之廓-幻想C館 -天狗の廓GensouBrothel官中+全回想存档 [1.4G/657M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/image343a09f8f46b3b37.png",
+      "https://image.acg.lol/file/2026/06/24/1-1.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.9302,
@@ -80942,7 +80999,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1sHWFyr15VOh7-IYRUBdpLg 提取码: 5zec",
       "视频": "未开始"
     },
-    "title": "欲灵狩猎 Lustful Spirit Hunt V0.41 精翻汉化+作弊+全CG存档[700M]"
+    "title": "欲灵狩猎 Lustful Spirit Hunt V0.41 精翻汉化+作弊+全CG存档[700M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/01/-2026-06-01-033021.md.png",
+      "https://image.acg.lol/file/2026/06/01/-2026-05-31-024627.md.png",
+      "https://image.acg.lol/file/2026/06/01/download.png"
+    ]
   },
   {
     "id": 1782854483268.8792,
@@ -81020,7 +81082,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/10QIH_FkSIxBHKnOEU1StGw 提取码:oqfh",
       "视频": "未开始"
     },
-    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.018官中步兵+存档[4.2G/]"
+    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.018官中步兵+存档[4.2G/]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/1-1e91af080ba384c86.md.jpg",
+      "https://image.acg.lol/file/2026/06/24/1-34c16b1754fb72d5f.md.jpg",
+      "https://image.acg.lol/file/2026/06/24/1-62c4b573f93a50111.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.5042,
@@ -81098,7 +81165,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1AxFT0BuiMyRMuBxP3OIygQ 提取码:zi3l",
       "视频": "未开始"
     },
-    "title": "灵魔女外传 Spirit Witch's Gaiden V1.21 官中步兵版 [4.6G]"
+    "title": "灵魔女外传 Spirit Witch's Gaiden V1.21 官中步兵版 [4.6G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/image12d1816339094deb.md.png",
+      "https://image.acg.lol/file/2026/06/24/164c4a9d89b13df9d.jpg"
+    ]
   },
   {
     "id": 1782854483268.8545,
@@ -81176,7 +81247,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/15F83oue-ENyCKD56rPc1Sg?pwd=2ui4",
       "视频": "未开始"
     },
-    "title": "疯狂岛 生存游戏 Mad Island V0.5.11.1beta官中步兵+DLC+控制台代码 [1.5G]"
+    "title": "疯狂岛 生存游戏 Mad Island V0.5.11.1beta官中步兵+DLC+控制台代码 [1.5G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/01/15/9c555e18648cec714c34b1e209b9b59c.md.jpg",
+      "https://pic.moebox.io/image/d7a6759f0bd4457c544eb5555fa1ff83.9uBwED"
+    ]
   },
   {
     "id": 1782854483268.9912,
@@ -81335,7 +81410,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1o2PcM-SZUjH22ZKxkyk6Ww 提取码:tatl",
       "视频": "未开始"
     },
-    "title": "神之血:伊德海拉之血 神の血:The Blood of Yidhra+全CG [4G/904M]"
+    "title": "神之血:伊德海拉之血 神の血:The Blood of Yidhra+全CG [4G/904M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/25/image341dabfa035ea4b2.png",
+      "https://image.acg.lol/file/2026/06/25/1-8.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.9297,
@@ -81413,7 +81492,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1-3kAGdCBMJ10h-wFRuQLdQ 提取码:3s6f",
       "视频": "未开始"
     },
-    "title": "弗雷亚的药剂店 フレイヤのポーション屋 Freya's Potion Shop+作弊码[5.4G]"
+    "title": "弗雷亚的药剂店 フレイヤのポーション屋 Freya's Potion Shop+作弊码[5.4G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/25/5794b43cdbdaf53551ec57ae3eea727c.md.jpg",
+      "https://pic.moebox.io/image/10002056777a0161d2f3216100.UIm8Cw"
+    ]
   },
   {
     "id": 1782854483268.4604,
@@ -81491,7 +81574,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1JJR_2vXpUyCWd1I9edY_4A?pwd=sevx",
       "视频": "未开始"
     },
-    "title": "常识改变模拟器 使用催○APP与心仪的她成为恋人吧 v1.017 官中正式版+存档[850M]"
+    "title": "常识改变模拟器 使用催○APP与心仪的她成为恋人吧 v1.017 官中正式版+存档[850M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/02/25/RJ01549139_img_smp5.md.webp",
+      "https://image.acg.lol/file/2026/02/25/RJ01549139_img_smp8.md.webp"
+    ]
   },
   {
     "id": 1782854483268.056,
@@ -81569,7 +81656,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1D6G_zw4hypapRF88jSB5CQ 提取码:pina",
       "视频": "未开始"
     },
-    "title": "社群审查 DX エロ検閲者 The Censor v5.0.5官中步兵+DLC+全CG存档 [2G]"
+    "title": "社群审查 DX エロ検閲者 The Censor v5.0.5官中步兵+DLC+全CG存档 [2G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/02/26/SLG66UC.png",
+      "https://image.acg.lol/file/2026/01/22/image007.md.png"
+    ]
   },
   {
     "id": 1782854483268.1116,
@@ -81647,7 +81738,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1vZ1om56jmZZZtlmW0_nz7g 提取码:h3u9",
       "视频": "未开始"
     },
-    "title": "我的秘密暑假 My Secret Summer Vacation 官中步兵[2.15G/]"
+    "title": "我的秘密暑假 My Secret Summer Vacation 官中步兵[2.15G/]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/26/photo_2026-06-26_02-05-16.md.jpg",
+      "https://image.acg.lol/file/2026/06/26/photo_2026-06-26_02-05-01.md.jpg",
+      "https://image.acg.lol/file/2026/06/26/image8c9a3e354df56090.png"
+    ]
   },
   {
     "id": 1782854483268.404,
@@ -81725,7 +81821,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1AVvTmcOi6qQuviH1tHa1ew 提取码:t8t2",
       "视频": "未开始"
     },
-    "title": "沙漠潜行者/沙漠追猎者 Desert Stalker Ver0.21.0 官中步兵+全CG[7.1G/6.74G]"
+    "title": "沙漠潜行者/沙漠追猎者 Desert Stalker Ver0.21.0 官中步兵+全CG[7.1G/6.74G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2025/12/09/-2025-12-08-210337.md.png",
+      "https://image.acg.lol/file/2025/12/09/-2025-12-08-211808.md.png",
+      "https://image.acg.lol/file/2025/12/09/-2025-12-08-211705.md.png"
+    ]
   },
   {
     "id": 1782854483268.0596,
@@ -81803,7 +81904,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/10QIH_FkSIxBHKnOEU1StGw 提取码:oqfh",
       "视频": "未开始"
     },
-    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.024官中步兵+存档+设定集[4.8G/1G]"
+    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.024官中步兵+存档+设定集[4.8G/1G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/1-62c4b573f93a50111.md.jpg",
+      "https://image.acg.lol/file/2026/06/26/-2026-06-24-210632.md.png"
+    ]
   },
   {
     "id": 1782854483268.814,
@@ -81881,7 +81986,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/14QUgoV3YcKv3mNzG1_nfUA 提取码:z4dh",
       "视频": "未开始"
     },
-    "title": "利斯塔利亚 - 阶级、领地、女人。将一切尽收囊中的逆袭故事 リスタリア - 階級・領地・女。すべてを掴む成り上がりストーリー AI汉化[880M]"
+    "title": "利斯塔利亚 - 阶级、领地、女人。将一切尽收囊中的逆袭故事 リスタリア - 階級・領地・女。すべてを掴む成り上がりストーリー AI汉化[880M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/26/download64b2d6d75c671fee.png",
+      "https://image.acg.lol/file/2026/06/26/1-4.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.2026,
@@ -81959,7 +82068,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1XBFjYqp3hYEH2oxqGj7nYw 提取码:bpp8",
       "视频": "未开始"
     },
-    "title": "45号电车 45番電車 v1.0 官中步兵正式版+存档[1.5G]"
+    "title": "45号电车 45番電車 v1.0 官中步兵正式版+存档[1.5G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/26/imagec8cac894fe2b2d43.png",
+      "https://image.acg.lol/file/2026/06/26/downloadf78619b3b7abdd88.png",
+      "https://image.acg.lol/file/2026/06/26/image81bf3743942cf660.png"
+    ]
   },
   {
     "id": 1782854483268.4927,
@@ -82037,7 +82151,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1TVgyJRVQ_icQ9R4LyDdoTw 提取码:65v3",
       "视频": "未开始"
     },
-    "title": "冒险途中全员告白 冒険の途中で全員に告白された Love Confessions on the Adventure 官中步兵+ 全CG存档[5.4G/1G]"
+    "title": "冒险途中全员告白 冒険の途中で全員に告白された Love Confessions on the Adventure 官中步兵+ 全CG存档[5.4G/1G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/27/1-5.md.jpg",
+      "https://image.acg.lol/file/2026/06/27/1-3.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.865,
@@ -82115,7 +82233,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1p4j5syF2-bIG6dpXcAra2A 提取码:ey03",
       "视频": "未开始"
     },
-    "title": "修干嘛？二手3C店的闇营业 Sex, Secrets & Used Tech やらない？中古屋の闇営業 v1.1官中步兵版+全CG存档 [1.4G]"
+    "title": "修干嘛？二手3C店的闇营业 Sex, Secrets & Used Tech やらない？中古屋の闇営業 v1.1官中步兵版+全CG存档 [1.4G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/25/1-577ae18042fa47186.md.jpg",
+      "https://image.acg.lol/file/2026/06/25/1-21bd955f4dd0bae53.md.jpg",
+      "https://image.acg.lol/file/2026/06/25/downloadab6304bd7816e60a.png"
+    ]
   },
   {
     "id": 1782854483268.7332,
@@ -82271,7 +82394,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1gtvB41F-_AwOTj0HMwfjsA 提取码:731h",
       "视频": "未开始"
     },
-    "title": "认知阻碍教室模拟器 認識阻害教室シミュレーター[95M]"
+    "title": "认知阻碍教室模拟器 認識阻害教室シミュレーター[95M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/27/1-3.md.webp",
+      "https://image.acg.lol/file/2026/06/27/1-1.md.webp"
+    ]
   },
   {
     "id": 1782854483268.3425,
@@ -82349,7 +82476,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1vzAMAvldiRfaju_QpsG_pw 提取码:f444",
       "视频": "未开始"
     },
-    "title": "汝为Y魔吗？II ～禁忌诱惑～汝はY魔なりや?II～Forbidden Temptation～AI汉化+全CG存档[800M]"
+    "title": "汝为Y魔吗？II ～禁忌诱惑～汝はY魔なりや?II～Forbidden Temptation～AI汉化+全CG存档[800M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/28/image8d49c6083c40ce48.png",
+      "https://image.acg.lol/file/2026/06/27/R254-2.md.png",
+      "https://image.acg.lol/file/2026/06/27/R254-2.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.9924,
@@ -82427,7 +82559,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1aEjbpv-uL8sssVsZtfXz7Q 提取码:3tb4",
       "视频": "未开始"
     },
-    "title": "心跳！性感按摩 ドキドキ!性感マッサージ V2.1.0+ DLC+全解锁存档[1.5G]"
+    "title": "心跳！性感按摩 ドキドキ!性感マッサージ V2.1.0+ DLC+全解锁存档[1.5G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/28/1-8.md.jpg",
+      "https://image.acg.lol/file/2026/06/28/1-1.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.0803,
@@ -82505,7 +82641,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1_qUPDX0Y5TuKajJwbhkYlA 提取码:009j",
       "视频": "未开始"
     },
-    "title": "快照！Snapshot! v0.9942 官中步兵版[2.3G]"
+    "title": "快照！Snapshot! v0.9942 官中步兵版[2.3G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/28/Yf4duH.md.jpg",
+      "https://image.acg.lol/file/2026/06/28/download26dd379f0771e230.png",
+      "https://image.acg.lol/file/2026/06/28/imagec116b8a7196872d7.md.png"
+    ]
   },
   {
     "id": 1782854483268.416,
@@ -82583,7 +82724,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/10QIH_FkSIxBHKnOEU1StGw 提取码:oqfh",
       "视频": "未开始"
     },
-    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.024官中步兵+存档+设定集[4.8G/1G]"
+    "title": "魅魔继承者 : 黛莉菈的Y欲冒险 Succubus Successor: Delilah's Juicy Journey v1.0.024官中步兵+存档+设定集[4.8G/1G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/24/1-34c16b1754fb72d5f.md.jpg",
+      "https://image.acg.lol/file/2026/06/24/1-2f64ec661d3326b0c.md.jpg",
+      "https://image.acg.lol/file/2026/06/24/1-59b5474dbe8e51605.jpg"
+    ]
   },
   {
     "id": 1782854483268.021,
@@ -82661,7 +82807,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/19h5ZuL2Q5ZJT-Mi_p-T27Q?pwd=prwm",
       "视频": "未开始"
     },
-    "title": "SB // Orks Ryona BBC v2.0[680M]"
+    "title": "SB // Orks Ryona BBC v2.0[680M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/04/24/bayj-2.md.png",
+      "https://image.acg.lol/file/2026/04/24/download.png",
+      "https://image.acg.lol/file/2026/06/28/imagee8aa96a2b5520974.md.png"
+    ]
   },
   {
     "id": 1782854483268.1663,
@@ -82739,7 +82890,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1TVgyJRVQ_icQ9R4LyDdoTw 提取码:65v3",
       "视频": "未开始"
     },
-    "title": "冒险途中全员告白 冒険の途中で全員に告白された Love Confessions on the Adventure V1.6.7a官中步兵+ 全CG存档[5.4G/1.3G]"
+    "title": "冒险途中全员告白 冒険の途中で全員に告白された Love Confessions on the Adventure V1.6.7a官中步兵+ 全CG存档[5.4G/1.3G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/27/download.png",
+      "https://image.acg.lol/file/2026/06/27/image.md.png"
+    ]
   },
   {
     "id": 1782854483268.771,
@@ -82817,7 +82972,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1yBDQjJNGQO3X3PXaHm5Scg 提取码: 9vta",
       "视频": "未开始"
     },
-    "title": "跟我开房！不然我曝光你小号！裏アカ晒すぞ！ラブホ来い！V1.1.1官中带全CG[2G]"
+    "title": "跟我开房！不然我曝光你小号！裏アカ晒すぞ！ラブホ来い！V1.1.1官中带全CG[2G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/07/1-3.md.jpg",
+      "https://image.acg.lol/file/2026/06/07/1-8.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.3958,
@@ -82895,7 +83054,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1Z6xWM3aolc64xQiWfD27tw 提取码:1090",
       "视频": "未开始"
     },
-    "title": "努力的你与二人的同居生活 ～离家出走辣妹的恩恩爱爱性活SLG～ 頑張るキミとのふたり暮らし ～家出ギャルイチャラブ性活SLG～v1.0.0 AI汉化版[2.4G/1.8G]"
+    "title": "努力的你与二人的同居生活 ～离家出走辣妹的恩恩爱爱性活SLG～ 頑張るキミとのふたり暮らし ～家出ギャルイチャラブ性活SLG～v1.0.0 AI汉化版[2.4G/1.8G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/29/1-6d118554d0aa9a75f.md.jpg",
+      "https://image.acg.lol/file/2026/06/29/-2026-06-29-041217.md.png"
+    ]
   },
   {
     "id": 1782854483268.1821,
@@ -82973,7 +83136,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/13LaelKTmzAwOo93txAmE8Q 提取码:7by2",
       "视频": "未开始"
     },
-    "title": "贵族的一日 7:00～10:00 貴族の1日 7:00～10:00 三部合集[1.7G/440M]"
+    "title": "贵族的一日 7:00～10:00 貴族の1日 7:00～10:00 三部合集[1.7G/440M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/29/image9daa59af4314581a.md.png",
+      "https://image.acg.lol/file/2026/06/29/1-3.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.2817,
@@ -83051,7 +83218,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1_ld6SWSJTz-xc8qJDM8fkA 提取码:yy66",
       "视频": "未开始"
     },
-    "title": "最强女战士。但是笨蛋。～X职修女来袭～ 最強の女戦士。ただしアホ。～X職シスター襲来～AI汉化+全CG存档[620M/450M]"
+    "title": "最强女战士。但是笨蛋。～X职修女来袭～ 最強の女戦士。ただしアホ。～X職シスター襲来～AI汉化+全CG存档[620M/450M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/29/-2026-06-29-142043.md.png",
+      "https://image.acg.lol/file/2026/06/29/image4962d1a624b0531c.png"
+    ]
   },
   {
     "id": 1782854483268.5876,
@@ -83129,7 +83300,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1g7ayt-vYIckqN6L4RH_G1Q 提取码:sr95",
       "视频": "未开始"
     },
-    "title": "人化巨乳猫娘的NTR记录 擬人化巨乳猫娘のドスケベ寝取られ記録AI汉化+全回想[400M/240M]"
+    "title": "人化巨乳猫娘的NTR记录 擬人化巨乳猫娘のドスケベ寝取られ記録AI汉化+全回想[400M/240M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/29/photo_2026-06-29_14-38-12.md.jpg",
+      "https://image.acg.lol/file/2026/06/29/photo_2026-06-29_14-38-09.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.5898,
@@ -83284,7 +83459,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/15F83oue-ENyCKD56rPc1Sg?pwd=2ui4",
       "视频": "未开始"
     },
-    "title": "疯狂岛 生存游戏 Mad Island V0.5.11.4beta官中步兵+DLC+控制台代码 [1.5G]"
+    "title": "疯狂岛 生存游戏 Mad Island V0.5.11.4beta官中步兵+DLC+控制台代码 [1.5G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/05/23/image.md.png",
+      "https://image.acg.lol/file/2026/01/15/9c555e18648cec714c34b1e209b9b59c.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.425,
@@ -83443,7 +83622,12 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1m5K-vYuKSNU64FFcPidS_w 提取码: eddr",
       "视频": "未开始"
     },
-    "title": "极道无赖EX:女警鮎川光--  極道無頼EX:女警鮎川光 v1.13 正式版+存档[2.3G/1.3G]"
+    "title": "极道无赖EX:女警鮎川光--  極道無頼EX:女警鮎川光 v1.13 正式版+存档[2.3G/1.3G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/05/1-3.md.jpg",
+      "https://image.acg.lol/file/2026/06/05/download.png",
+      "https://image.acg.lol/file/2026/06/05/1-6.md.jpg"
+    ]
   },
   {
     "id": 1782854483268.204,
@@ -83521,7 +83705,11 @@
       "版本及更新时间等": "https://pan.baidu.com/s/1RqMpogU4viiVKgM8_Kguyg 提取码: enuk",
       "视频": "未开始"
     },
-    "title": "『异世界NTR旅馆 ～恋人和妹妹在不知不觉间被夺走～ 【异世宿】』『異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ 【イセヤド】』v1.40+存档[3.7G]"
+    "title": "『异世界NTR旅馆 ～恋人和妹妹在不知不觉间被夺走～ 【异世宿】』『異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ 【イセヤド】』v1.40+存档[3.7G]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/06/03/433-2.jpg",
+      "https://image.acg.lol/file/2026/06/03/image.md.png"
+    ]
   },
   {
     "id": 1782854483268.649,
@@ -83598,6 +83786,10 @@
       "更新日志": "◆与迷信的野子来一场略带色气的猜拳对决！\n\n夜晚的路上，突然被不认识的女孩子叫住。\n「等一下！听说跟陌生人猜拳运气会变好！」\n那个自称野子的女孩，似乎真的把街头巷尾流传的都市传说当真了。\n「拜托了，就陪我玩一局！」\n被她的气势推着开始的猜拳。赢了的话她会开心地说「果然我运气很好！」，输了的话就会嘟囔着「诶，不应该啊……」。\n明明只是一晚的猜拳对决，回过神来却已经停不下来了。\n\n◆游戏内容\n・规则很简单！总之就是跟野子猜拳！\n・每赢一次她的堕落值就会上升，立绘也会根据堕落值发生变化！\n・不断切换的丰富立绘演出，还有大量CG收录！\n・收录4部手绘动画！\n\n◆角色介绍\n最近运气差到了极点。考试成绩一落千丈、恋爱毫无进展、甚至还摔了一跤把钱包弄丢了。\n这样的野子在网上发现了「跟陌生人猜拳运气会变好」的谜之都市传说。\n与其说是容易相信，不如说是全盘接受。今晚也在夜路上等着某人——下一个目标，看来就是你。\n\n◆作品信息\n・游玩时间：约30分钟\n・CG差分：70张\n・立绘：26张\n・手绘动画：4部",
       "视频": "未开始"
     },
-    "title": "野子的开运猜拳！野子の開運じゃんけん！AI汉化\n[540M/380M]"
+    "title": "野子的开运猜拳！野子の開運じゃんけん！AI汉化\n[540M/380M]",
+    "coverUrls": [
+      "https://image.acg.lol/file/2026/07/01/1-6.md.jpg",
+      "https://image.acg.lol/file/2026/07/01/1-2.md.jpg"
+    ]
   }
 ]
