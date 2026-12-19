@@ -82,7 +82,10 @@ function splitGames(gamesFile, outDir) {
             _rawData: {
                 '文件ID': rd['文件ID'] || '',
                 '_评级': gradeKey ? (rd[gradeKey] || '') : '',
-                '_最后修改': rd['最后修改时间'] || ''
+                '_最后修改': rd['最后修改时间'] || '',
+                // 创建时间：用来区分「新收录」和「有更新」（v3 首页「本周新作」按它算）。
+                // lite / full 一直带着（_创建 / 创建时间），只有 v3 这份以前漏了。
+                '_创建': rd['创建时间'] || ''
             },
             _c: chunkIdx
         });
