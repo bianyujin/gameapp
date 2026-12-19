@@ -4,7 +4,8 @@
 //   2) 作为 App 的图片通道 —— 带 &w=&fmt=&q= 时先经 wsrv 压成小图（国内手机直连 wsrv 不通，
 //      但 Cloudflare 机房出海是通的），压缩失败则回退原图，保证图一定能出来。
 // 只允许已知的图床/预览站域名，避免被当成开放代理滥用。
-const ALLOWED_HOSTS = /(^|\.)(moebox\.io|ibb\.co|postimg\.cc|imgbox\.com|coklw\.vip|coklw\.net|acg\.lol)$/i;
+// BI: 允许表要和 ui-preview/batch1/assets/core.js 的 COVER_HOSTS 保持一致（改一边就改另一边）。
+const ALLOWED_HOSTS = /(^|\.)(moebox\.io|moebox\.pages\.dev|ibb\.co|postimg\.cc|imgbox\.com|coklw\.vip|coklw\.net|acg\.lol|cloudflare-imgbed-6yw\.pages\.dev)$/i;
 
 const DAY = 86400;
 const HALF_HOUR = 1800;
@@ -19,6 +20,15 @@ function imgResponse(buf, ct) {
             // 图片路径带日期、内容不会变 → 长缓存；HTML 预览页会更新 → 短缓存
             'Cache-Control': 'public, max-age=' + (isImage ? DAY : HALF_HOUR)
         }
+    });
+}
+
+// 图片请求没拿到图：照上游的状态码回，并且不缓存。
+// BI: 以前一律 200 + 缓存 —— <img> 拿到的是一坨 HTML，浏览器和手机壳都会把它当成这张图记住。
+function notImageResponse(ok, status) {
+    return new Response(ok ? 'not an image' : ('upstream ' + status), {
+        status: ok ? 502 : status,
+        headers: { 'Cache-Control': 'no-store' }
     });
 }
 
@@ -60,6 +70,8 @@ export async function onRequestGet(context) {
     if (fmt === 'jpeg') fmt = 'jpg';
     const q = parseInt(sp.get('q') || '', 10);
     const isGif = /\.gif(\?|$)/i.test(target);
+    // BI: 「要一张图」= 带宽度参数，或者目标本身就是动图；其余（不带 w 的）按抓预览页 HTML 处理
+    const wantImage = wantW > 0 || isGif;
     if (wantW > 0 && !isGif && /^(webp|jpg|png)$/.test(fmt)) {
         // 压缩结果对同一 URL 不变，边缘缓存住，避免每次都回源 wsrv 消耗配额
         const cache = caches.default;
@@ -78,15 +90,23 @@ export async function onRequestGet(context) {
         const upstream = await fetch(target, {
             headers: {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
-                'Accept': 'image/*,text/html,*/*'
+                // BI: 要图就只收图。带着 text/html 去要，部分图床会把 webp 转成 png/gif（实测 55/150 变大）
+                'Accept': wantImage ? 'image/webp,image/*;q=0.8' : 'image/*,text/html,*/*'
             },
             signal: AbortSignal.timeout(12000),
             cf: { cacheTtl: HALF_HOUR, cacheEverything: true }
         });
+        const ct = (upstream.headers.get('content-type') || '').toLowerCase();
         // 必须用 arrayBuffer 原样转发字节：之前用 text() 会把图片二进制按 UTF-8
         // 解码再重编码，字节被 U+FFFD 替换损坏，导致代理出的图片全部无法解码
         const buf = await upstream.arrayBuffer();
-        return imgResponse(buf, upstream.headers.get('content-type') || 'application/octet-stream');
+        // BI: 图片请求却没拿到图（404、防盗链的 HTML 提示页…）→ 不冒充成功、不缓存。
+        // 只认「明确是文本」的类型（html / plain / json / xml）；octet-stream、没写类型的照旧放行，交给浏览器认。
+        const knownNonImage = /^(text\/|application\/(json|xml|xhtml|javascript))/i.test(ct);
+        if (wantImage && (!upstream.ok || knownNonImage)) {
+            return notImageResponse(upstream.ok, upstream.status);
+        }
+        return imgResponse(buf, ct || 'application/octet-stream');
     } catch (e) {
         return new Response('upstream error', { status: 504 });
     }
