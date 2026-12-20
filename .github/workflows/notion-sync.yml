@@ -48,6 +48,11 @@ jobs:
       - name: 检测网盘链接失效
         run: node check-links.js
 
+      # sync-notion.js 在同步末尾就分片，那时封面还没提取；不重拆的话，
+      # games-lite / games-v3 / games-full 要等到下一轮才带上本轮新抓到的封面。
+      - name: 重新分片（封面和二维码处理完之后再拆）
+        run: node tools/split-data.js
+
       - name: 提交推送
         run: |
           git config user.name "github-actions[bot]"
