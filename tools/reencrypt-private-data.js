@@ -5,8 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const OLD_KEY = process.argv[2]; // e.g. [已删除]
-const NEW_KEY = process.argv[3]; // e.g. [已删除]@CXH
+const OLD_KEY = process.argv[2]; // 旧密码：命令行参数传入；真实值只记在本地备忘，绝不写进仓库（2026-12-20 轮换时清理）
+const NEW_KEY = process.argv[3]; // 新密码：同上
 if (!OLD_KEY || !NEW_KEY) {
   console.error('usage: node tools/reencrypt-private-data.js <oldKey> <newKey>');
   process.exit(2);
