@@ -18,7 +18,10 @@ function imgResponse(buf, ct) {
         headers: {
             'Content-Type': type,
             // 图片路径带日期、内容不会变 → 长缓存；HTML 预览页会更新 → 短缓存
-            'Cache-Control': 'public, max-age=' + (isImage ? DAY : HALF_HOUR)
+            'Cache-Control': 'public, max-age=' + (isImage ? DAY : HALF_HOUR),
+            // BK: 这个地址和站点同源。万一有人把它当页面顶层打开（抓来的 HTML、漏网的 SVG），
+            // sandbox 让里面的脚本一律不执行；<img> / fetch() 的用法不受影响。
+            'Content-Security-Policy': "sandbox; default-src 'none'"
         }
     });
 }
@@ -102,7 +105,8 @@ export async function onRequestGet(context) {
         const buf = await upstream.arrayBuffer();
         // BI: 图片请求却没拿到图（404、防盗链的 HTML 提示页…）→ 不冒充成功、不缓存。
         // 只认「明确是文本」的类型（html / plain / json / xml）；octet-stream、没写类型的照旧放行，交给浏览器认。
-        const knownNonImage = /^(text\/|application\/(json|xml|xhtml|javascript))/i.test(ct);
+        // BK: 要图就只认位图。SVG 能带脚本，经本站同源返回后在 WebView 里顶层打开就是站内执行；PDF / zip 同样不是图。
+        const knownNonImage = /^(text\/|application\/(json|xml|xhtml|javascript|pdf|zip))/i.test(ct) || /image\/svg/i.test(ct);
         if (wantImage && (!upstream.ok || knownNonImage)) {
             return notImageResponse(upstream.ok, upstream.status);
         }
